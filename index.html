@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<titl>document</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    height:110vh;
+    display:flex;
+    
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(to right,hsl(258, 80%, 49%),#fcb69f);
+}
+
+h1{
+    margin-bottom:20px;
+    letter-spacing:2px;
+    text-shadow: 3px 3px #090101;
+    color: #ff5722;
+}
+.p{
+    color: #090101;
+    text-shadow: 0cm;
+}
+
+.container{
+    width:95%;
+    max-width:400px;
+    height: 85vh;
+    background:#08eaea;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(18, 5, 5, 0.2);
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    padding:20px;
+    overflow:hidden;
+
+}
+.container h2{
+    color: rgb(33, 3, 48);
+}
+
+.slider{
+    display:flex;
+    width:300%;
+    height:100%;
+    transition:0.5s;
+}
+
+.slide{
+    width:100%;
+    flex-shrink:0;
+}
+
+.slide h2{
+    margin-bottom:15px;
+    color:#333;
+}
+
+.slide p{
+    margin:8px 0;
+}
+
+button{
+    padding:10px;
+    border:none;
+    border-radius:5px;
+    background:hwb(267 3% 68%);
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    border: 2px solid red;
+    border-radius: 12px;
+    padding: 5px;
+    margin-top: -10px;
+    margin-bottom: 100px;
+    margin-right: 80px;
+    margin-left: 80px;
+
+}
+
+button:hover{
+    background:hwb(251 14% 0%);
+}
+</style>
+</head>
+<header>
+<h1>BIODATA</h1>
+</header>
+<div class="container">
+
+    <div class="slider">
+
+        <!-- Slide 1 -->
+        <div class="slide">
+            <h1 style="  color: coral;  
+            text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black; font-size: 22px;
+            font-weight: bold;">PERSONAL DETAILS</h1>
+            <p><strong>Name:-</strong> Anuj Pal</p><br>
+            <p><strong>Date of Birth:</strong> 30 june 1997</p><br>
+            <p><strong>Height:-</strong> 5'5"</p><br>
+            <p><strong>Religion:-</strong> Hindu</p><br>
+            <p><strong>Contact:-</strong> xyz.</p><br>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide">
+            <h1 style="color: coral;  
+            text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;  font-size: 20px;
+            font-weight: bold;">EDUCATION DETAILS</h1>
+            <p><strong>Qualification:-</strong> ITI(Electrician)</p><br>
+            <p><strong>Graduation:-</strong> Bachelor Of Science (Mathematics)<br><i>960/1600</i> </p><br>
+            <p><strong>Intermediate:-</strong> UP Board <i>(380/500)</i></p><br>
+            <p><strong>High School:-</strong> UP Board (482/600)</p>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide">
+            <h1 style="color: coral;  
+            text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;  font-size: 25px;
+            font-weight: bold;">FAMILY DETAILS</h1>
+            <p><strong>Father Name:-</strong> Mr. Madan Pal</p><br>
+            <p><strong>Mother Name:-</strong> Mrs. Urmila Devi (HouseWife)</p><br>
+            <p><strong>Brother -</strong> 3</p><br>
+            <p><strong>Elder Brother:-</strong>  Sanoj Pal (Marrid)</b></p><br>
+            <p><strong>Third Brother:-</strong> Vipin Pal</p>
+            <p><strong>Youngest Brother:-</strong> Arpit Pal(Student)</p>
+            <p><strong>Address:-</strong> Bakhariya, Raghaopur, Mallawan, <br>Hardoi, Uttar Paradesh </p><br>
+        </div>
+
+    </div>
+
+    <button onclick="nextSlide()">Next</button>
+
+</div>
+
+<script>
+let index = 0;
+const slider = document.querySelector(".slider");
+
+function nextSlide(){
+    index++;
+    if(index > 2){
+        index = 0;
+    }
+    slider.style.transform = "translateX(-" + (index * 100) + "%)";
+}
+</script>
+
+</body>
+</html>
